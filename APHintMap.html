@@ -231,7 +231,7 @@
             }
 
             $scope.UpdateLink = function () {
-                if (!/^[a-z0-9]{22}$/i.test($scope.trackerUUID)) { return; }
+                if (!/^[a-z0-9_-]{22}$/i.test($scope.trackerUUID)) { return; }
                 LoadStaticTracker($scope.trackerUUID);
                 LoadTracker($scope.trackerUUID);
             }
